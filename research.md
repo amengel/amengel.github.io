@@ -4,6 +4,14 @@ permalink: /research/
 title: Research
 pubs:
 
+    - title:   "All Aboard? Solidarity Between People of Color and Validated Voter Turnout Among Black, Latino, and Asian Adults"
+      author:  ""
+      journal: "American Political Science Review"
+      note:    "with Efrén Pérez, Kasheena Rogbeer, and Emily Ortiz"
+      year:    "2026"
+      url:     ""
+      abstract: "Solidarity between people of color (PoC) unifies the political opinions of Black, Asian, Latino, and other racially stigmatized adults. Does it also galvanize their political behavior? This question demands scrutiny because PoC are more than one-third of eligible U.S. voters and display significant partisan heterogeneity. We evaluate two competing hypotheses about the (un)conditional degree of PoC’s solidarity-based voting. Survey experiments (N = 2,550) three weeks before 2024’s presidential election show that exposure to shared discrimination activated solidarity, which was positively associated with validated turnout among Black, Asian, and Latino Democrats. In a three-wave panel of these populations (N = 3,627), pre-election solidarity was also positively associated with validated turnout in November 2024 among Democratic PoC, net of state fixed effects and covariates. Across studies, solidarity decreased Republican PoC’s turnout, consistent with Democrat Kamala Harris’ underperformance among voters of color in the 2024 election. We discuss implications for PoC’s political diversity."
+  
     - title:   "Right-Wing Shift? Evaluating Authoritarianism, Social Dominance, and System Justification Among People of Color Before and After the 2024 Election"
       author:  ""
       journal: "Journal of Race, Ethnicity, and Politics"
