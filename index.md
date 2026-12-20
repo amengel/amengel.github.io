@@ -14,6 +14,8 @@ I was also a co-investigator on the 2021-2022 University of North Carolina Syste
 
 At times I post [informal writeups](https://www.amengelhardt.com/writing/) on topics related to my research.
 
+I also created and maintain the [semtabler](https://github.com/amengel/semtabler) R package.
+
 ## Contact
 Department of Political Science<br />
 S-701 Social and Behavioral Sciences Building<br />
